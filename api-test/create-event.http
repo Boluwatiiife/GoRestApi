@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+content-type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6IjF0ZXN0QGdtYWlsLmNvbSIsImV4cCI6MTc4NzIxNDAzMywidXNlcklkIjowfQ.NRo9mQSOeBz8gvJBvmXjdp7MSoewB_duCV8Pa5KriVw
+
+{
+    "name":"fire lord Ozaiii",
+    "description":"new opportunity",
+    "location":"Bayse",
+    "dateTime":"2025-01-01T15:30:00.000Z"
+}
